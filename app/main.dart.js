@@ -142282,7 +142282,7 @@ $0(){return B.yU},
 $S:323}
 A.bhg.prototype={
 $1(a){var s=null
-return A.bW4(B.b0A,"Novature HRMS","1.0.0 Build 30",A.b([A.q(this.a+" ("+A.c(this.b.h(0,"company_code"))+")",s,s,s,s,s,s,s,s,s)],t.p),a)},
+return A.bW4(B.b0A,"Novature HRMS","1.0.0 Build 31",A.b([A.q(this.a+" ("+A.c(this.b.h(0,"company_code"))+")",s,s,s,s,s,s,s,s,s)],t.p),a)},
 $S:95}
 A.bhh.prototype={
 $1(a){return this.a.$0()},
@@ -161850,7 +161850,7 @@ B.bp3=new A.P9(1,"end")
 B.dz=new A.P9(2,"center")
 B.UG=new A.cN("TOTAL",null,null,8)
 B.bp4=new A.cN("ESI MONTHLY CONTRIBUTION STATEMENT",null,null,2)
-B.bp5=new A.cN("Notes: EPS wages are capped at \u20b915,000 and are nil for members aged 58 or more. EDLI is 0.5% of EDLI wages, capped at the EPF wage ceiling (\u20b925,000 from 17 Sep 2026; \u20b915,000 before). Employee EPF and employer EPF use the amounts in the locked payroll. Admin charges are not included. Upload the ECR .txt file to EPFO; this sheet is for your records.",null,null,7)
+B.bp5=new A.cN("Notes: EPS wages are capped at the EPF wage ceiling (\u20b925,000 from 17 Sep 2026; \u20b915,000 before) and are nil for members aged 58 or more. EDLI is 0.5% of EDLI wages, capped at the EPF wage ceiling (\u20b925,000 from 17 Sep 2026; \u20b915,000 before). Employee EPF and employer EPF use the amounts in the locked payroll. Admin charges are not included. Upload the ECR .txt file to EPFO; this sheet is for your records.",null,null,7)
 B.bp6=new A.cN("Note: shares are the amounts in the locked Novature payroll (employee share rounded up to the next rupee as per ESI rules). The ESIC portal calculates the challan itself from Sheet1.",null,null,7)
 B.bp7=new A.cN("EPF MONTHLY CONTRIBUTION \u2013 PAYABLE SUMMARY",null,null,2)
 B.bp8=new A.aMm(2,"crc64")
