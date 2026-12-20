@@ -1,3 +1,20 @@
+﻿NOVATURE HRMS - 4. LEAVE POLICY (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+"MANDATORY columns: leave_code, leave_name"
+"OPTIONAL columns: enabled, annual_entitlement, credit_frequency, credit_month, credit_day, carry_forward, carry_forward_ceiling (leave blank when not needed)"
+COLUMN NOTES:
+"  - leave_code: short unique code such as CL, EL, SL, LOP. leave_name: name shown to employees."
+"  - enabled: YES = employees can use this leave, NO = hidden."
+"  - annual_entitlement: days per year, for example 12."
+"  - credit_frequency: monthly, yearly or one_time."
+  - credit_month: month number 1-12 for yearly credit (1 = January). credit_day: day of month 1-28.
+"  - carry_forward: YES or NO. carry_forward_ceiling: maximum days carried to next year, 0 = no limit / none."
+
 leave_code,leave_name,enabled,annual_entitlement,credit_frequency,credit_month,credit_day,carry_forward,carry_forward_ceiling
 CL,Casual Leave,YES,12,monthly,,1,NO,0
 EL,Earned Leave,YES,15,yearly,1,1,YES,30
@@ -7,3 +24,5 @@ OD,On Duty,YES,0,one_time,,1,NO,0
 COMP,Compensatory Off,YES,0,one_time,,1,NO,0
 MAT,Maternity Leave,NO,182,one_time,,1,NO,0
 PAT,Paternity Leave,NO,5,one_time,,1,NO,0
+BEREAVEMENT,Bereavement Leave,NO,3,yearly,1,1,NO,0
+MARRIAGE,Marriage Leave,NO,5,one_time,,1,NO,0

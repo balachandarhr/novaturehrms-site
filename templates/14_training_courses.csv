@@ -1,3 +1,17 @@
+﻿NOVATURE HRMS - 14. TRAINING COURSES (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+MANDATORY columns: title
+"OPTIONAL columns: category, duration_hours, mandatory, material_url (leave blank when not needed)"
+COLUMN NOTES:
+"  - duration_hours: number of hours, for example 2 or 1.5."
+"  - mandatory: true / YES for mandatory training, false / NO otherwise."
+"  - material_url: link to the training material, or blank."
+
 title,category,duration_hours,mandatory,material_url
 Fire safety induction,Safety,2,true,
 5S workplace basics,Quality,3,false,https://example.com/5s.pdf

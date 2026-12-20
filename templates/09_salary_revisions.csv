@@ -1,2 +1,16 @@
+﻿NOVATURE HRMS - 9. BULK INCREMENTS (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+"MANDATORY columns: employee_code, component_code, revised_amount, effective_from"
+"OPTIONAL columns: previous_amount, arrears_from, remarks (leave blank when not needed)"
+COLUMN NOTES:
+"  - component_code: salary component being revised, for example BASIC or HRA."
+  - previous_amount and revised_amount: monthly amounts in rupees.
+  - effective_from: date the new amount starts. arrears_from: first date for arrears when the revision is back-dated; blank = no arrears.
+
 employee_code,component_code,previous_amount,revised_amount,effective_from,arrears_from,remarks
 EMP001,BASIC,18000,20000,2026-10-01,,Annual increment

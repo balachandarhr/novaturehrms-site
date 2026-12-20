@@ -1,3 +1,19 @@
+﻿NOVATURE HRMS - 2. SHIFTS (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+"MANDATORY columns: shift_name, start_time, end_time"
+"OPTIONAL columns: grace_minutes, crosses_midnight, active (leave blank when not needed)"
+COLUMN NOTES:
+"  - shift_name: unique name, for example General Shift. Shift patterns and employee records use this name."
+"  - start_time and end_time: 24-hour time HH:MM, for example 09:00 or 21:30."
+"  - grace_minutes: minutes allowed after start_time before a punch counts as late, for example 15."
+"  - crosses_midnight: YES when the shift ends on the next day (Night Shift 21:00 to 06:00), otherwise NO."
+  - active: YES or NO. Blank = YES.
+
 shift_name,start_time,end_time,grace_minutes,crosses_midnight,active
 General Shift,09:00,18:00,15,NO,YES
 Night Shift,21:00,06:00,15,YES,YES

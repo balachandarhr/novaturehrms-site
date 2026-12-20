@@ -1,2 +1,17 @@
-employee_code,payroll_month,attendance_days,payable_days,lop_days,ot_hours,ot_rate,other_earnings,other_deductions,tds_override,remarks
-EMP001,2026-10-01,26,30,0,8,150,0,0,,Monthly payroll input
+﻿NOVATURE HRMS - 11. MANUAL PAYROLL INPUTS (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+"MANDATORY columns: employee_code, payroll_month"
+"OPTIONAL columns: attendance_days, payable_days, lop_days, ot_hours, ot_rate, overtime_pay, incentives, arrears, other_earnings, salary_advance_deduction, fine_penalty, other_deductions, tds_override, remarks (leave blank when not needed)"
+COLUMN NOTES:
+"  - payroll_month: any date in the payroll month, for example 01-10-2026."
+  - Days columns may have half days (for example 25.5). payable_days = days paid; lop_days = loss of pay days.
+  - ot_hours: overtime hours. ot_rate: rupees per OT hour. overtime_pay: OT amount when you calculate it yourself (then ot_rate is not used).
+  - Amount columns are rupees for this month only. tds_override: blank = TDS calculated by the system.
+
+employee_code,payroll_month,attendance_days,payable_days,lop_days,ot_hours,ot_rate,overtime_pay,incentives,arrears,other_earnings,salary_advance_deduction,fine_penalty,other_deductions,tds_override,remarks
+EMP001,2026-10-01,26,30,0,8,150,0,2000,0,0,0,0,0,,Monthly payroll input

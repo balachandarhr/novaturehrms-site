@@ -1,2 +1,17 @@
+﻿NOVATURE HRMS - 1. BRANCHES AND LOCATIONS (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+MANDATORY columns: branch_name
+"OPTIONAL columns: latitude, longitude, geofence_radius_m, active (leave blank when not needed)"
+COLUMN NOTES:
+"  - branch_name: unique branch / location name, for example Head Office or Unit 2."
+"  - latitude and longitude: GPS position of the branch for attendance geofence, decimal degrees (for example 13.0827 and 80.2707). Fill both or leave both blank."
+"  - geofence_radius_m: allowed distance in metres for mobile punch, for example 75. Blank = default."
+  - active: YES or NO. Blank = YES.
+
 branch_name,latitude,longitude,geofence_radius_m,active
 Head Office,,,75,YES

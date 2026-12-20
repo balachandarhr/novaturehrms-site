@@ -1,3 +1,16 @@
+﻿NOVATURE HRMS - 13. ASSETS AND MACHINES (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+"MANDATORY columns: asset_code, name"
+"OPTIONAL columns: category, serial_no, notes (leave blank when not needed)"
+COLUMN NOTES:
+"  - asset_code: unique code of the asset, for example AST-001. Uploading the same code again updates that asset."
+"  - category: for example Laptop, Machine, Phone, Vehicle."
+
 asset_code,name,category,serial_no,notes
 AST-001,Dell Latitude 5440,Laptop,DL5440X12,Issued with charger
 MC-012,Stitching machine 12,Machine,JUKI-88213,Line 2

@@ -1,3 +1,22 @@
+﻿NOVATURE HRMS - 3. EMPLOYEE MASTER (SINGLE FILE) (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Upload this file before leave balances, salary and payroll files."
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+"MANDATORY columns: Emp No, Emp Name, Date of Joining"
+OPTIONAL columns: all other columns (leave blank when not needed)
+COLUMN NOTES:
+  - One row per employee. Blank cells never overwrite data already saved.
+"  - Emp No: unique employee code, for example EMP001 (format as Text)."
+  - EPF UAN Number: 12 digits. ESI Number: 10 digits. Mobile Number: 10 digits. Bank IFSC Code: for example SBIN0001234.
+  - EPF Exceed Ceiling (YES/NO): YES only when PF is paid on full basic wages above the wage ceiling.
+"  - Email ID: official email. When filled, the employee login is created automatically."
+"  - Salary columns (Basic, HRA, ...): monthly amounts in rupees. 0 or blank = nil; nil lines never print on the payslip."
+  - Address (optional): can be filled later by the employee.
+
 Emp No,Emp Name,Father Name,Designation,Department,EPF UAN Number,ESI Number,EPF Exceed Ceiling (YES/NO),DOB,Date of Joining,Bank Account Number,Bank Name,Bank IFSC Code,Mobile Number,Email ID,Address (optional),Basic,HRA,Conveyance Allowance,Special Allowance,Incentives,Overtime Pay,Arrears,Washing Allowance,Uniform Allowance,Professional Tax,Other Deductions,TDS (fixed),Salary Advance Deduction,Fine / Penalty
 EMP001,Ravi Kumar,Murugan K,Machine Operator,Production,100200300400,3112345678,NO,15-06-1995,01-04-2026,000123456789,State Bank of India,SBIN0001234,9876543210,ravi.kumar@company.com,"12 Gandhi Street, Chennai 600001",18000,7200,1600,3000,1500,0,0,500,400,200,0,1000,0,0
 EMP002,Priya S,Senthil R,Accounts Executive,Accounts,,,YES,1998-02-20,2026-05-10,0045123456,Indian Bank,IDIB000T123,9840012345,priya.s@company.com,,15000,6000,1600,0,0,0,0,0,0,200,0,0,2000,100

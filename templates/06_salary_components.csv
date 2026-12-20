@@ -1,5 +1,38 @@
+﻿NOVATURE HRMS - 6. SALARY AND ANNUAL-BENEFIT RULES (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+"MANDATORY columns: component_code, component_name, component_type"
+"OPTIONAL columns: calculation_type, default_value, percentage_of, annual_ceiling, eligibility_rule, payment_frequency, prorate_by_attendance, minimum_amount, maximum_amount, rounding_rule, payslip_label, show_on_payslip, active (leave blank when not needed)"
+COLUMN NOTES:
+"  - component_code: unique code such as BASIC, HRA, PF_EMP. Do not change the codes of standard components."
+"  - component_type: earning, deduction, employer_contribution or annual_benefit."
+"  - calculation_type: fixed or percentage. percentage_of: component code the percentage applies to, for example BASIC."
+"  - default_value: amount in rupees, or the percentage when calculation_type is percentage."
+"  - payment_frequency: monthly or annual. prorate_by_attendance, show_on_payslip, active: YES or NO."
+  - rounding_rule: for example nearest_rupee.
+
 component_code,component_name,component_type,calculation_type,default_value,percentage_of,annual_ceiling,eligibility_rule,payment_frequency,prorate_by_attendance,minimum_amount,maximum_amount,rounding_rule,payslip_label,taxable,active
 BASIC,Basic Salary,earning,fixed,0,,,,monthly,YES,,,nearest_rupee,Basic Salary,YES,YES
 HRA,House Rent Allowance,earning,percentage,40,BASIC,,As per company policy,monthly,YES,,,nearest_rupee,HRA,YES,YES
+CONVEYANCE,Conveyance Allowance,earning,fixed,1600,,,All employees,monthly,YES,,,nearest_rupee,Conveyance Allowance,YES,YES
+SPECIAL,Special Allowance,earning,fixed,0,,,As per offer letter,monthly,YES,,,nearest_rupee,Special Allowance,YES,YES
+INCENTIVE,Incentives,earning,fixed,0,,,Performance / production incentive,monthly,NO,,,nearest_rupee,Incentives,YES,YES
+OT_PAY,Overtime Pay,earning,fixed,0,,,Approved overtime,monthly,NO,,,nearest_rupee,Overtime Pay,YES,YES
+ARREARS,Arrears,earning,fixed,0,,,Increment / revision arrears,monthly,NO,,,nearest_rupee,Arrears,YES,YES
+WASHING,Washing Allowance,earning,fixed,0,,,Uniformed staff,monthly,YES,,,nearest_rupee,Washing Allowance,YES,YES
+UNIFORM,Uniform Allowance,earning,fixed,0,,,Uniformed staff,monthly,YES,,,nearest_rupee,Uniform Allowance,YES,YES
+PT,Professional Tax,deduction,fixed,0,,,Fixed amount; 0 = use state PT slabs,monthly,NO,,,nearest_rupee,Professional Tax,NO,YES
+OTHER_DED,Other Deductions,deduction,fixed,0,,,Any other recovery,monthly,NO,,,nearest_rupee,Other Deductions,NO,YES
+TDS,TDS (fixed),deduction,fixed,0,,,Fixed monthly TDS; payroll input tds_override wins,monthly,NO,,,nearest_rupee,TDS,NO,YES
+SAL_ADV,Salary Advance Deduction,deduction,fixed,0,,,Advance recovery instalment,monthly,NO,,,nearest_rupee,Salary Advance Deduction,NO,YES
+FINE,Fine / Penalty,deduction,fixed,0,,,As per standing orders,monthly,NO,,,nearest_rupee,Fine / Penalty,NO,YES
 PF_EMP,Employee PF,deduction,percentage,12,BASIC,21600,Apply statutory ceiling/company policy,monthly,YES,,1800,nearest_rupee,Provident Fund,NO,YES
+ESI_EMP,Employee ESI,deduction,percentage,0.75,GROSS,,Apply statutory eligibility,monthly,YES,,,nearest_rupee,ESI,NO,YES
+PF_ER,Employer PF,employer_contribution,percentage,12,BASIC,21600,Apply statutory ceiling/company policy,monthly,YES,,1800,nearest_rupee,Employer PF,NO,YES
 GRATUITY,Gratuity Provision,annual_benefit,percentage,4.81,BASIC,,As per applicable law,annual,YES,,,nearest_rupee,Gratuity,NO,YES
+BONUS,Annual Bonus,annual_benefit,percentage,8.33,BASIC,,As per applicable law/company policy,annual,YES,,,nearest_rupee,Bonus,YES,YES
+INSURANCE,Insurance Benefit,annual_benefit,fixed,0,,25000,Eligible active employees,annual,NO,,25000,nearest_rupee,Insurance,NO,YES

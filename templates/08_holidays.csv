@@ -1,3 +1,18 @@
+﻿NOVATURE HRMS - 8. HOLIDAYS (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+"MANDATORY columns: holiday_date, holiday_name"
+"OPTIONAL columns: holiday_type, applicable_branch, optional (leave blank when not needed)"
+COLUMN NOTES:
+"  - holiday_date: DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD."
+"  - holiday_type: national, festival, company or branch."
+  - applicable_branch: branch name for a branch-only holiday; blank = all branches.
+"  - optional: YES for restricted / optional holidays, otherwise NO."
+
 holiday_date,holiday_name,holiday_type,applicable_branch,optional
 2026-01-26,Republic Day,national,,NO
 2026-08-15,Independence Day,national,,NO

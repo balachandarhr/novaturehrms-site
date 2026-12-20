@@ -1,3 +1,17 @@
-employee_code,component_code,amount,eligible,effective_from
-EMP001,BASIC,18000,YES,2026-04-01
-EMP001,HRA,7200,YES,2026-04-01
+﻿NOVATURE HRMS - 7. SALARY STRUCTURE ONLY (OPTIONAL) (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+"MANDATORY columns: Emp No, Effective From"
+OPTIONAL columns: every salary component column (leave blank when not needed)
+COLUMN NOTES:
+  - One row per employee. Each salary component is a column with the monthly amount in rupees.
+  - 0 or blank = nil; nil lines never print on the payslip.
+"  - Effective From: date the structure starts (DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD)."
+
+Emp No,Effective From,Basic,HRA,Conveyance Allowance,Special Allowance,Incentives,Overtime Pay,Arrears,Washing Allowance,Uniform Allowance,Professional Tax,Other Deductions,TDS (fixed),Salary Advance Deduction,Fine / Penalty
+EMP001,01-04-2026,18000,7200,1600,3000,1500,0,0,500,400,200,0,1000,0,0
+EMP002,01-04-2026,15000,6000,1600,0,0,0,0,0,0,200,0,0,2000,100

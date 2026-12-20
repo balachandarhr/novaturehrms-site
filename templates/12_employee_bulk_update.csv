@@ -1,2 +1,18 @@
-employee_code,department,designation,mobile,email,manager_employee_code,branch,shift_name,weekly_off,date_of_birth,basic_salary,bank_account,bank_ifsc,uan,esi_number
-EMP001,Production,Supervisor,9876500001,emp001@example.com,EMP000,Head Office,General,Sunday,1990-05-14,18000,123456789012,SBIN0000123,100200300400,3100123456
+﻿NOVATURE HRMS - 12. EMPLOYEE BULK UPDATE (SAMPLE IMPORT SHEET)
+INSTRUCTIONS
+"Step 1: Keep the column headings (the row just above the sample data) unchanged. Do not rename, reorder or delete columns."
+Step 2: Replace the sample rows with your company data. You may delete the sample rows. You may keep or delete these instruction rows.
+Step 3: Save the file as CSV (in Excel: File > Save As > CSV UTF-8 (Comma delimited)) and upload it in the app.
+"Dates: use DD-MM-YYYY, DD/MM/YYYY or YYYY-MM-DD (for example 15-06-1995, 15/06/1995 or 1995-06-15)."
+"IMPORTANT (Excel): before typing or saving, select the Emp No / Employee Code, Mobile, Bank Account, UAN, ESI and Postal Code columns and set their format to Text. Otherwise Excel drops leading zeros and turns long numbers into 1.01E+11, which cannot be imported."
+MANDATORY columns: Employee Code
+OPTIONAL columns: all other columns (leave blank when not needed)
+COLUMN NOTES:
+  - Keep Employee Code plus only the columns you want to change. You may delete columns you do not need.
+"  - Blank cells are left unchanged, and no new employees are created (use template 3 for new employees)."
+  - Manager Employee Code: Emp No of the reporting manager. Branch: branch name from template 1. Shift Name: shift name from template 2.
+"  - Weekly Off: day name, for example Sunday. EPF Exceed Ceiling: YES or NO."
+  - UAN: 12 digits. ESI IP Number: 10 digits. Mobile: 10 digits. Bank IFSC: for example SBIN0001234.
+
+Employee Code,Full Name,Date of Birth,Date of Joining,Department,Designation,Mobile,Email,Gender,Blood Group,Grade,Employee Category,Employment Type,Cost Center,Branch,Manager Employee Code,Shift Name,Weekly Off,Confirmation Date,Basic Salary,Bank Name,Bank Account,Bank IFSC,UAN,ESI IP Number,PAN,City,State,Postal Code,EPF Exceed Ceiling
+EMP001,,15-08-1995
